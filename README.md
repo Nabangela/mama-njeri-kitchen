@@ -77,30 +77,5 @@ The images in `images/` are **placeholders**. Replace them with real photos
 
 Credit each photographer as the licence requires (Wikimedia Commons licences usually do).
 
-### Photo credits
 
-_Add your credits here once you have replaced the placeholders._
 
-## Put the project on GitHub
-
-1. On <https://github.com/new> create a **public** repository named **Mama-Njeri-Kitchen**
-   (do not add a README, .gitignore or licence; this project already has them).
-2. In a terminal inside the project folder run (replace `YOUR-USERNAME`):
-
-```bash
-git init
-git add .
-git commit -m "Mama Njeri Kitchen restaurant website"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/Mama-Njeri-Kitchen.git
-git push -u origin main
-```
-
-3. Copy the repository URL, `https://github.com/YOUR-USERNAME/Mama-Njeri-Kitchen`, and paste it
-   into the assignment submission box.
-
-## Notes
-
-- The restaurant name, address, phone number, email, prices and testimonials are sample content
-  written for this project.
-- `php/config.php` uses the default XAMPP database login. Never reuse that on a real server.
